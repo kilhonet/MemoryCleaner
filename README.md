@@ -191,15 +191,6 @@ Every setting is saved as soon as you change it and used again at the next launc
 
 MemoryCleaner does **not** update itself. At startup it checks for a new version and shows a notice; clicking **[Yes]** opens the download page and closes the program. New versions are released manually after internal testing and announced on the [MemoryCleaner page](https://kilho.net/memorycleaner). See the [update policy notice](https://en.kilho.net/archives/notice/2940).
 
-**Version history**
-
-| Version | Date | Changes |
-|---|---|---|
-| 3.0.0 | 2026-09-29 | Rebuilt in pure C, faster and more stable — tray memory use down by more than 95% and program size down by about 98%, choose what to clean, automatic cache purging (anti-stutter for games), cached memory shown on the main screen, default cleanup settings tuned for games and video, button to restore defaults, more reliable update checks and startup |
-| 2.0.3 | 2026-09-03 | Better full-screen detection so games and videos aren't interrupted, more stable shutdown, more accurate completion notifications, optimized repeated cleaning, more stable settings |
-| 2.0.2 | 2026-08-13 | Option to skip cleaning while in full screen, auto-start settings removed on uninstall, more reliable settings loading and auto-start |
-| 2.0.1 | 2026-07-13 | Stronger browser memory cleanup, better long-running stability, more reliable notifications and settings, Spanish added |
-
 ## License
 
 MemoryCleaner is **freeware**. Use it for free without restriction anywhere — at work, at home, in government offices or at school — and redistribute it freely.

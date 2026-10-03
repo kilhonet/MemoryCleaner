@@ -191,15 +191,6 @@ Cada ajuste se guarda en cuanto lo cambia y se vuelve a usar en el próximo inic
 
 MemoryCleaner **no** se actualiza solo. Al iniciarse comprueba si hay una versión nueva y muestra un aviso; al hacer clic en **[Sí]** abre la página de descarga y cierra el programa. Las versiones nuevas se publican manualmente tras pruebas internas y se anuncian en la [página de MemoryCleaner](https://kilho.net/memorycleaner). Consulte el [aviso sobre la política de actualizaciones](https://en.kilho.net/archives/notice/2940).
 
-**Historial de versiones**
-
-| Versión | Fecha | Cambios |
-|---|---|---|
-| 3.0.0 | 2026-09-29 | Rehecho por completo en C puro, más rápido y estable: memoria en espera en la bandeja reducida más de un 95 % y tamaño del programa alrededor de un 98 %, elección de las áreas a limpiar, vaciado automático de la caché (anti-tirones en juegos), caché mostrada en la pantalla de inicio, ajustes de limpieza predeterminados pensados para juegos y vídeo, botón para restaurar los valores predeterminados, comprobación de actualizaciones e inicio más fiables |
-| 2.0.3 | 2026-09-03 | Mejor detección de pantalla completa para no interrumpir juegos y vídeos, cierre más estable, avisos de fin de limpieza más precisos, limpiezas repetidas optimizadas, ajustes más estables |
-| 2.0.2 | 2026-08-13 | Opción para saltarse la limpieza a pantalla completa, el inicio automático se elimina al desinstalar, carga de ajustes e inicio automático más fiables |
-| 2.0.1 | 2026-07-13 | Limpieza de memoria de navegadores reforzada, más estabilidad en sesiones largas, avisos y ajustes más fiables, se añade el español |
-
 ## Licencia
 
 MemoryCleaner es **freeware**. Puede usarlo gratis y sin restricciones en cualquier lugar —en la empresa, en casa, en organismos públicos o en centros educativos— y redistribuirlo libremente.
