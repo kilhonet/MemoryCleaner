@@ -28,8 +28,8 @@ Closing the window sends it to the notification area (system tray), where it kee
 - **Anti-stutter for games** — When cache (the standby list) builds up and free memory runs low, it purges just the cache.
 - **Full-screen detection** — Skips automatic cleaning while a game, video or presentation is running full screen.
 - **Memory status** — See physical memory, virtual memory, working set and cached memory on the main screen and the tray icon.
-- **Lightweight** — A single executable that uses only about 1 MB while waiting in the tray.
-- **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Spanish · Arabic.
+- **Lightweight** — A single executable of about 100 KB that uses only about 1 MB while waiting in the tray.
+- **22 languages** — Korean · English · Japanese · Chinese (Simplified · Traditional) · German · French · Spanish · Italian · Portuguese (Brazil · Portugal) · Russian · Dutch · Swedish · Danish · Norwegian · Arabic · Polish · Turkish · Indonesian · Vietnamese · Hindi.
 
 ## Download / Installation
 
@@ -78,9 +78,9 @@ Cleaning memory requires administrator rights, so Windows shows an administrator
 
 | Group | Items |
 |---|---|
-| **Auto clean** | **Clean when physical memory usage is higher than (%)** · **Clean when pagefile usage is higher than (%)** · **Clean when total workingset usage is higher than (%)** · **Clean automatically if interval (minutes) exceeded.** · **Purge cached (standby list) memory (anti-stutter)** · **Skip cleaning in full screen** |
+| **Auto clean** | **Clean when physical memory usage is higher than (%)** · **Clean when pagefile usage is higher than (%)** · **Clean when total workingset usage is higher than (%)** · **Clean automatically if interval (minutes) exceeded** · **Purge cached (standby list) memory (anti-stutter)** · **Skip cleaning in full screen** |
 | **Clean targets** | **File cache** · **working set** · **Standby list (low priority)** · **Registry cache** · **Combine memory** · **Standby list \*** · **Modified page list \*** |
-| **General** | **Run on system start** · **Clean when you click on the task icon** |
+| **General** | **Run on system start** · **Clean when you click the tray icon** |
 | Bottom | Current version and the **Defaults** button |
 
 **Tray icon**
@@ -88,7 +88,7 @@ Cleaning memory requires administrator rights, so Windows shows an administrator
 | Action | Result |
 |---|---|
 | Hover | Physical memory · virtual memory · working set usage |
-| Left-click | Opens the window (cleans right away if **Clean when you click on the task icon** is on) |
+| Left-click | Opens the window (cleans right away if **Clean when you click the tray icon** is on) |
 | Right-click | **MemoryCleaner** (open window) · **Crafted by Kilho** (product page) · **Quit** |
 
 While cleaning, the tray icon changes shape, so you can tell it's working without opening the window.
@@ -113,16 +113,16 @@ Items marked `*` can cause brief stutters during games or video playback, so the
 Click **Clean memory** on **Home**. The button changes to **Cleaning** while it works and back to **Clean memory** when it's done. Click it once when your PC feels sluggish after running many programs for a long time, or right before launching a big game or editing program.
 
 **Clean from the tray icon without opening the window**
-Turn on **Config → Clean when you click on the task icon**, and a single click on the tray icon cleans memory. When it's done, an "Optimized memory." notification appears. While this is on, open the window with a right-click on the tray icon → **MemoryCleaner**.
+Turn on **Config → Clean when you click the tray icon**, and a single click on the tray icon cleans memory. When it's done, an "Optimized memory." notification appears. While this is on, open the window with a right-click on the tray icon → **MemoryCleaner**.
 
 **Check memory status without the window**
 Hover over the tray icon to see physical memory · virtual memory · working set usage — enough to judge whether cleaning is needed without opening the window.
 
 **Clean automatically when memory runs short**
-Under **Config → Auto clean**, turn on **Clean when physical memory usage is higher than (%)** and choose a threshold (30 – 90%) in the box next to it. When usage goes over the threshold, MemoryCleaner cleans on its own. If you rely heavily on the page file, also turn on **Clean when pagefile usage is higher than (%)**; if programs hogging memory is the problem, turn on **Clean when total workingset usage is higher than (%)**. When cleaning doesn't bring usage down, it waits before cleaning again rather than cleaning over and over, so cleaning never becomes a burden itself.
+Under **Config → Auto clean**, turn on **Clean when physical memory usage is higher than (%)** and choose a threshold (30 – 90%) in the box next to it. When usage goes over the threshold, MemoryCleaner cleans on its own. If you rely heavily on the page file, also turn on **Clean when pagefile usage is higher than (%)**; if programs hogging memory is the problem, turn on **Clean when total workingset usage is higher than (%)**.
 
 **Clean at a regular interval**
-Turn on **Clean automatically if interval (minutes) exceeded.** and pick 5 · 10 · 20 · 30 · 40 · 50 · 60 minutes; it then cleans at that interval regardless of usage. Good for keeping a PC that stays on for long periods light.
+Turn on **Clean automatically if interval (minutes) exceeded** and pick 5 · 10 · 20 · 30 · 40 · 50 · 60 minutes; it then cleans at that interval regardless of usage. Good for keeping a PC that stays on for long periods light.
 
 **When a game gets choppier the longer you play (cache purging)**
 Sometimes a game stutters more and more the longer it runs, until only restarting the game fixes it. That's because Windows keeps files it has read as cache (the standby list); when this builds up and free memory runs out, Windows has to reclaim that cache in a hurry, which makes the game stutter for a moment. Turn on **Purge cached (standby list) memory (anti-stutter)**, and when the cache goes over the **Purge when cached (MB) is higher than** threshold (512 · 1024 · 2048 · 4096 MB) while free memory drops below the **Purge when free memory (MB) is lower than** threshold (1024 · 2048 · 4096 · 8192 · 16384 MB), it purges just the cache ahead of time. It acts only when both conditions are met, and after purging the conditions clear by themselves, so it only steps in when needed.
@@ -171,12 +171,12 @@ Every setting is saved as soon as you change it and used again at the next launc
 | Item | Default |
 |---|---|
 | Cleaning by physical memory · pagefile · working set usage | Off (90% when turned on) |
-| Clean automatically if interval (minutes) exceeded. | Off (30 minutes when turned on) |
+| Clean automatically if interval (minutes) exceeded | Off (30 minutes when turned on) |
 | Purge cached (standby list) memory | Off (cached ≥ 1024 MB · free < 4096 MB when turned on) |
 | Skip cleaning in full screen | On |
 | Clean targets | File cache · working set · Standby list (low priority) · Registry cache · Combine memory |
 | Run on system start | On in the installed version |
-| Clean when you click on the task icon | Off |
+| Clean when you click the tray icon | Off |
 | Language | Follows the Windows region setting (English if the language isn't supported) |
 
 ## Requirements
@@ -184,7 +184,6 @@ Every setting is saved as soon as you change it and used again at the next launc
 - Windows 10 · Windows 11 (64-bit)
 - Administrator rights — needed to clean memory. A permission prompt appears when you run it (but not when it starts through **Run on system start**).
 - No other components to install.
-- The internet connection is used only for new-version notices.
 
 ## Updates
 

@@ -28,8 +28,8 @@ Al cerrar la ventana pasa al área de notificación (bandeja del sistema), donde
 - **Anti-tirones en juegos** — Cuando la caché (la lista de espera) se acumula y falta memoria libre, vacía solo la caché.
 - **Detección de pantalla completa** — Se salta la limpieza automática mientras un juego, vídeo o presentación está a pantalla completa.
 - **Estado de la memoria** — Vea la memoria física, la virtual, el conjunto de trabajo y la caché en la pantalla de inicio y en el icono de la bandeja.
-- **Ligero** — Un solo ejecutable que ocupa alrededor de 1 MB mientras espera en la bandeja.
-- **9 idiomas** — Coreano · inglés · japonés · chino · ruso · italiano · francés · español · árabe.
+- **Ligero** — Un solo ejecutable de unos 100 KB que ocupa alrededor de 1 MB mientras espera en la bandeja.
+- **22 idiomas** — Coreano · inglés · japonés · chino (simplificado · tradicional) · alemán · francés · español · italiano · portugués (Brasil · Portugal) · ruso · neerlandés · sueco · danés · noruego · árabe · polaco · turco · indonesio · vietnamita · hindi.
 
 ## Descarga / Instalación
 
@@ -68,8 +68,8 @@ Limpiar la memoria requiere permisos de administrador, por lo que Windows muestr
 | Elemento | Contenido |
 |---|---|
 | Barra | Uso de la memoria física |
-| **física** | Usada / total (MB) y porcentaje de uso |
-| **virtual** | Uso de la memoria virtual, incluido el archivo de paginación |
+| **Física** | Usada / total (MB) y porcentaje de uso |
+| **Virtual** | Uso de la memoria virtual, incluido el archivo de paginación |
 | **Trabajo** | Memoria ocupada por los programas abiertos y su proporción |
 | **Caché** | Memoria que Windows mantiene como caché (el mismo valor que «En caché» en el Administrador de tareas) y su proporción respecto a la memoria física |
 | **Limpiar memoria** | Limpia ahora mismo. Cambia a **Limpiando** mientras trabaja |
@@ -78,9 +78,9 @@ Limpiar la memoria requiere permisos de administrador, por lo que Windows muestr
 
 | Grupo | Elementos |
 |---|---|
-| **Limpieza automática** | **Limpiar cuando uso de memoria física es mayor que (%)** · **Limpiar cuando uso archivo paginación es mayor que (%)** · **Limpiar cuando uso total del conj. trabajo es superior al (%)** · **Limpiar automáticamente si se excede intervalo (minutos).** · **Vaciar la caché (lista de espera) (anti-tirones)** · **No limpiar en pantalla completa** |
+| **Limpieza automática** | **Limpiar cuando uso de memoria física es mayor que (%)** · **Limpiar cuando uso archivo paginación es mayor que (%)** · **Limpiar cuando uso total del conj. trabajo es superior al (%)** · **Limpiar automáticamente si se excede intervalo (minutos)** · **Vaciar la caché (lista de espera) (anti-tirones)** · **No limpiar en pantalla completa** |
 | **Áreas a limpiar** | **Caché de archivos** · **Trabajo** · **Lista de espera (baja prioridad)** · **Caché del registro** · **Combinar memoria** · **Lista de espera \*** · **Lista de páginas modificadas \*** |
-| **General** | **Ejecutar al iniciar el sistema** · **Limpiar con clic en icono de la tarea** |
+| **General** | **Ejecutar al iniciar el sistema** · **Limpiar al hacer clic en la bandeja** |
 | Abajo | Versión actual y botón **Predeterminados** |
 
 **Icono de la bandeja**
@@ -88,8 +88,8 @@ Limpiar la memoria requiere permisos de administrador, por lo que Windows muestr
 | Acción | Resultado |
 |---|---|
 | Pasar el ratón | Uso de la memoria física · virtual · del conjunto de trabajo |
-| Clic izquierdo | Abre la ventana (limpia al momento si **Limpiar con clic en icono de la tarea** está activado) |
-| Clic derecho | **Limpiar memoria** (abrir la ventana) · **Elaborado por Kilho** (página de presentación) · **Salir** |
+| Clic izquierdo | Abre la ventana (limpia al momento si **Limpiar al hacer clic en la bandeja** está activado) |
+| Clic derecho | **MemoryCleaner** (abrir la ventana) · **Elaborado por Kilho** (página de presentación) · **Salir** |
 
 Mientras limpia, el icono de la bandeja cambia de aspecto, así que sabe que está trabajando sin abrir la ventana.
 
@@ -113,7 +113,7 @@ Los elementos marcados con `*` pueden provocar tirones breves en juegos o al rep
 Pulse **Limpiar memoria** en **Inicio**. Mientras trabaja, el botón cambia a **Limpiando** y al terminar vuelve a **Limpiar memoria**. Púlselo cuando el PC vaya pesado tras tener muchos programas abiertos mucho tiempo, o justo antes de abrir un juego grande o un programa de edición.
 
 **Quiere limpiar desde el icono de la bandeja sin abrir la ventana**
-Active **Configurar → Limpiar con clic en icono de la tarea** y un solo clic en el icono de la bandeja limpiará la memoria. Al terminar aparece la notificación «Memoria optimizada.». Mientras este ajuste esté activado, abra la ventana con clic derecho en el icono → **Limpiar memoria**.
+Active **Configurar → Limpiar al hacer clic en la bandeja** y un solo clic en el icono de la bandeja limpiará la memoria. Al terminar aparece la notificación «Memoria optimizada.». Mientras este ajuste esté activado, abra la ventana con clic derecho en el icono → **MemoryCleaner**.
 
 **Quiere ver el estado de la memoria sin la ventana**
 Pase el ratón sobre el icono de la bandeja para ver el uso de la memoria física · virtual · del conjunto de trabajo: suficiente para saber si hace falta limpiar sin abrir la ventana.
@@ -122,7 +122,7 @@ Pase el ratón sobre el icono de la bandeja para ver el uso de la memoria físic
 En **Configurar → Limpieza automática**, active **Limpiar cuando uso de memoria física es mayor que (%)** y elija un umbral (30 – 90 %) en la casilla de al lado. Cuando el uso supere el umbral, MemoryCleaner limpiará solo. Si usa mucho el archivo de paginación, active también **Limpiar cuando uso archivo paginación es mayor que (%)**; si el problema son los programas que acaparan memoria, active **Limpiar cuando uso total del conj. trabajo es superior al (%)**. Cuando la limpieza no baja el uso, espera antes de volver a limpiar en lugar de hacerlo una y otra vez, para que la limpieza no se convierta en una carga.
 
 **Quiere limpiar a intervalos regulares**
-Active **Limpiar automáticamente si se excede intervalo (minutos).** y elija 5 · 10 · 20 · 30 · 40 · 50 · 60 minutos: limpiará con ese intervalo sin importar el uso. Útil para mantener ligero un PC que pasa mucho tiempo encendido.
+Active **Limpiar automáticamente si se excede intervalo (minutos)** y elija 5 · 10 · 20 · 30 · 40 · 50 · 60 minutos: limpiará con ese intervalo sin importar el uso. Útil para mantener ligero un PC que pasa mucho tiempo encendido.
 
 **Un juego va cada vez más a tirones cuanto más juega (vaciar la caché)**
 A veces un juego da cada vez más tirones con el tiempo, hasta que solo se arregla reiniciándolo. Se debe a que Windows guarda como caché (la lista de espera) los archivos que ya ha leído; cuando esa caché se acumula y la memoria libre se agota, Windows tiene que recuperarla a toda prisa y el juego se congela un instante. Active **Vaciar la caché (lista de espera) (anti-tirones)**: cuando la caché supere el umbral **Vaciar si la caché (MB) supera** (512 · 1024 · 2048 · 4096 MB) y a la vez la memoria libre baje del umbral **Vaciar si la memoria libre (MB) es menor que** (1024 · 2048 · 4096 · 8192 · 16384 MB), vaciará solo la caché por adelantado. Solo actúa cuando se cumplen las dos condiciones, y al vaciarla estas desaparecen solas, así que solo interviene cuando hace falta.
@@ -171,12 +171,12 @@ Cada ajuste se guarda en cuanto lo cambia y se vuelve a usar en el próximo inic
 | Elemento | Valor predeterminado |
 |---|---|
 | Limpieza según el uso de la memoria física · archivo de paginación · conjunto de trabajo | Desactivado (umbral del 90 % al activarlo) |
-| Limpiar automáticamente si se excede intervalo (minutos). | Desactivado (30 minutos al activarlo) |
+| Limpiar automáticamente si se excede intervalo (minutos) | Desactivado (30 minutos al activarlo) |
 | Vaciar la caché (lista de espera) | Desactivado (caché ≥ 1024 MB · memoria libre < 4096 MB al activarlo) |
 | No limpiar en pantalla completa | Activado |
 | Áreas a limpiar | Caché de archivos · Trabajo · Lista de espera (baja prioridad) · Caché del registro · Combinar memoria |
 | Ejecutar al iniciar el sistema | Activado en la versión instalada |
-| Limpiar con clic en icono de la tarea | Desactivado |
+| Limpiar al hacer clic en la bandeja | Desactivado |
 | Idioma | Sigue la configuración regional de Windows (inglés si el idioma no está disponible) |
 
 ## Requisitos
@@ -184,7 +184,6 @@ Cada ajuste se guarda en cuanto lo cambia y se vuelve a usar en el próximo inic
 - Windows 10 · Windows 11 (64 bits)
 - Permisos de administrador: necesarios para limpiar la memoria. Aparece una solicitud al ejecutarlo (pero no cuando se inicia con **Ejecutar al iniciar el sistema**).
 - No hay que instalar ningún otro componente.
-- La conexión a Internet solo se usa para avisar de nuevas versiones.
 
 ## Actualizaciones
 

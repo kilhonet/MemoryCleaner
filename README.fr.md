@@ -28,8 +28,8 @@ Fermer la fenêtre l'envoie dans la zone de notification (barre d'état système
 - **Anti-saccades en jeu** — Quand le cache (la liste de veille) s'accumule et que la mémoire libre manque, il vide uniquement le cache.
 - **Détection du plein écran** — Saute le nettoyage automatique pendant qu'un jeu, une vidéo ou une présentation est en plein écran.
 - **État de la mémoire** — Mémoire physique, mémoire virtuelle, ensemble de travail et cache sur l'écran d'accueil et l'icône de la barre d'état.
-- **Léger** — Un seul exécutable, qui n'occupe qu'environ 1 Mo en attente dans la barre d'état.
-- **9 langues** — Coréen · anglais · japonais · chinois · russe · italien · français · espagnol · arabe.
+- **Léger** — Un seul exécutable d'environ 100 Ko, qui n'occupe qu'environ 1 Mo en attente dans la barre d'état.
+- **22 langues** — Coréen · anglais · japonais · chinois (simplifié · traditionnel) · allemand · français · espagnol · italien · portugais (Brésil · Portugal) · russe · néerlandais · suédois · danois · norvégien · arabe · polonais · turc · indonésien · vietnamien · hindi.
 
 ## Téléchargement / Installation
 
@@ -49,7 +49,7 @@ Nettoyer la mémoire nécessite les droits d'administrateur : Windows affiche do
 1. Lancez MemoryCleaner et cliquez sur **Oui** dans la demande d'autorisation d'administrateur.
 2. **Accueil** affiche l'utilisation de la mémoire physique sous forme de barre et de chiffres, avec en dessous la mémoire virtuelle · l'ensemble de travail · le cache. Les valeurs se mettent à jour chaque seconde.
 3. Cliquez sur **Nettoyer la mémoire** : le bouton devient **Nettoyage en cours**, et une fois terminé vous voyez aussitôt la baisse de l'utilisation.
-4. Pour qu'il nettoie tout seul, cliquez sur **Config** et activez les conditions voulues sous **Nettoyage automatique**.
+4. Pour qu'il nettoie tout seul, cliquez sur **Paramètres** et activez les conditions voulues sous **Nettoyage automatique**.
 5. Fermer la fenêtre laisse MemoryCleaner actif dans la barre d'état. Cliquez sur l'icône pour rouvrir la fenêtre.
 
 ### Organisation de l'écran
@@ -59,7 +59,7 @@ Nettoyer la mémoire nécessite les droits d'administrateur : Windows affiche do
 | Élément | Rôle |
 |---|---|
 | **Accueil** | L'écran principal, avec l'état de la mémoire et le bouton **Nettoyer la mémoire** |
-| **Config** | Nettoyage automatique · Zones à nettoyer · Général |
+| **Paramètres** | Nettoyage automatique · Zones à nettoyer · Général |
 | **Donner** | Ouvre la page de don |
 | Logo KILHO.net | Ouvre la page de présentation de MemoryCleaner |
 
@@ -74,13 +74,13 @@ Nettoyer la mémoire nécessite les droits d'administrateur : Windows affiche do
 | **Cache** | Mémoire que Windows garde en cache (la même valeur que « En cache » dans le Gestionnaire des tâches) et sa part de la mémoire physique |
 | **Nettoyer la mémoire** | Nettoie tout de suite. Devient **Nettoyage en cours** pendant le travail |
 
-**Config**
+**Paramètres**
 
 | Groupe | Éléments |
 |---|---|
-| **Nettoyage automatique** | **Mémoire physique (%) : Nettoyer si utilisation dépasse.** · **Fichier de pagination (%) : Nettoyer si utilisation dépasse.** · **Ensemble de travail (%) : Nettoyer si utilisation dépasse.** · **Nettoyer quand l'intervalle (minutes) dépasse.** · **Vider le cache (liste de veille) (anti-saccades)** · **Ne pas nettoyer en plein écran** |
+| **Nettoyage automatique** | **Mémoire physique (%) : Nettoyer si utilisation dépasse** · **Fichier de pagination (%) : Nettoyer si utilisation dépasse** · **Ensemble de travail (%) : Nettoyer si utilisation dépasse** · **Nettoyer quand l'intervalle (minutes) dépasse** · **Vider le cache (liste de veille) (anti-saccades)** · **Ne pas nettoyer en plein écran** |
 | **Zones à nettoyer** | **Cache de fichiers** · **Travail** · **Liste de veille (basse priorité)** · **Cache du registre** · **Combiner la mémoire** · **Liste de veille \*** · **Liste des pages modifiées \*** |
-| **Général** | **Lancer au démarrage** · **Cliquez sur l'icône de la barre pour nettoyer.** |
+| **Général** | **Lancer au démarrage** · **Nettoyer au clic sur l'icône de la barre** |
 | En bas | Version actuelle et bouton **Par défaut** |
 
 **Icône de la barre d'état**
@@ -88,8 +88,8 @@ Nettoyer la mémoire nécessite les droits d'administrateur : Windows affiche do
 | Action | Résultat |
 |---|---|
 | Survol | Utilisation de la mémoire physique · virtuelle · de l'ensemble de travail |
-| Clic gauche | Ouvre la fenêtre (nettoie aussitôt si **Cliquez sur l'icône de la barre pour nettoyer.** est activé) |
-| Clic droit | **Nettoyeur** (ouvrir la fenêtre) · **Créé par Kilho** (page de présentation) · **Quitter** |
+| Clic gauche | Ouvre la fenêtre (nettoie aussitôt si **Nettoyer au clic sur l'icône de la barre** est activé) |
+| Clic droit | **MemoryCleaner** (ouvrir la fenêtre) · **Créé par Kilho** (page de présentation) · **Quitter** |
 
 Pendant le nettoyage, l'icône change d'aspect : vous savez qu'il travaille sans ouvrir la fenêtre.
 
@@ -113,16 +113,16 @@ Les éléments marqués `*` peuvent provoquer de brèves saccades en jeu ou pend
 Cliquez sur **Nettoyer la mémoire** dans **Accueil**. Le bouton devient **Nettoyage en cours** pendant le travail, puis redevient **Nettoyer la mémoire**. Cliquez-y une fois quand votre PC s'alourdit après avoir laissé beaucoup de programmes ouverts, ou juste avant de lancer un gros jeu ou un logiciel de montage.
 
 **Nettoyer depuis l'icône sans ouvrir la fenêtre**
-Activez **Config → Cliquez sur l'icône de la barre pour nettoyer.** : un simple clic sur l'icône nettoie la mémoire. À la fin, la notification « Mémoire optimisée. » s'affiche. Tant que ce réglage est activé, ouvrez la fenêtre par un clic droit sur l'icône → **Nettoyeur**.
+Activez **Paramètres → Nettoyer au clic sur l'icône de la barre** : un simple clic sur l'icône nettoie la mémoire. À la fin, la notification « Mémoire optimisée. » s'affiche. Tant que ce réglage est activé, ouvrez la fenêtre par un clic droit sur l'icône → **MemoryCleaner**.
 
 **Voir l'état de la mémoire sans la fenêtre**
 Survolez l'icône de la barre d'état pour voir l'utilisation de la mémoire physique · virtuelle · de l'ensemble de travail — de quoi juger s'il faut nettoyer sans ouvrir la fenêtre.
 
 **Nettoyer automatiquement quand la mémoire manque**
-Sous **Config → Nettoyage automatique**, activez **Mémoire physique (%) : Nettoyer si utilisation dépasse.** et choisissez un seuil (30 – 90 %) dans la case à côté. Dès que l'utilisation dépasse le seuil, MemoryCleaner nettoie tout seul. Si vous sollicitez beaucoup le fichier d'échange, activez aussi **Fichier de pagination (%) : Nettoyer si utilisation dépasse.** ; si ce sont les programmes gourmands en mémoire qui posent problème, activez **Ensemble de travail (%) : Nettoyer si utilisation dépasse.**. Quand le nettoyage ne fait pas baisser l'utilisation, il attend avant de recommencer au lieu de nettoyer en boucle, pour que le nettoyage ne devienne pas lui-même une charge.
+Sous **Paramètres → Nettoyage automatique**, activez **Mémoire physique (%) : Nettoyer si utilisation dépasse** et choisissez un seuil (30 – 90 %) dans la case à côté. Dès que l'utilisation dépasse le seuil, MemoryCleaner nettoie tout seul. Si vous sollicitez beaucoup le fichier d'échange, activez aussi **Fichier de pagination (%) : Nettoyer si utilisation dépasse** ; si ce sont les programmes gourmands en mémoire qui posent problème, activez **Ensemble de travail (%) : Nettoyer si utilisation dépasse**.
 
 **Nettoyer à intervalle régulier**
-Activez **Nettoyer quand l'intervalle (minutes) dépasse.** et choisissez 5 · 10 · 20 · 30 · 40 · 50 · 60 minutes : il nettoie alors à cet intervalle, quelle que soit l'utilisation. Pratique pour garder léger un PC qui reste allumé longtemps.
+Activez **Nettoyer quand l'intervalle (minutes) dépasse** et choisissez 5 · 10 · 20 · 30 · 40 · 50 · 60 minutes : il nettoie alors à cet intervalle, quelle que soit l'utilisation. Pratique pour garder léger un PC qui reste allumé longtemps.
 
 **Quand un jeu devient de plus en plus saccadé au fil de la partie (vider le cache)**
 Il arrive qu'un jeu saccade de plus en plus au fil du temps, jusqu'à ce que seul un redémarrage du jeu règle le problème. C'est que Windows garde les fichiers déjà lus en cache (la liste de veille) ; quand ce cache s'accumule et que la mémoire libre s'épuise, Windows doit le récupérer en urgence, ce qui fige le jeu un instant. Activez **Vider le cache (liste de veille) (anti-saccades)** : quand le cache dépasse le seuil **Vider si le cache (Mo) dépasse** (512 · 1024 · 2048 · 4096 Mo) et qu'en même temps la mémoire libre passe sous le seuil **Vider si la mémoire libre (Mo) est sous** (1024 · 2048 · 4096 · 8192 · 16384 Mo), il vide uniquement le cache à l'avance. Il n'agit que si les deux conditions sont réunies, et une fois le cache vidé elles disparaissent d'elles-mêmes : il n'intervient que quand c'est utile.
@@ -141,7 +141,7 @@ Inutile de ne l'activer que pour jouer. Il n'occupe qu'environ 1 Mo dans la barr
 **Ne pas nettoyer en plein écran** est activé d'emblée. Pendant qu'un jeu, une vidéo ou une présentation est en plein écran, le nettoyage automatique est sauté pour éviter toute saccade. Une fois sorti du plein écran, il reprend normalement.
 
 **Choisir soi-même les zones à nettoyer**
-Cochez les zones à nettoyer sous **Config → Zones à nettoyer**. Le bouton **Nettoyer la mémoire** comme le nettoyage automatique suivent ces choix. Si rien n'est coché, il n'y a rien à faire : le bouton **Nettoyer la mémoire** est grisé.
+Cochez les zones à nettoyer sous **Paramètres → Zones à nettoyer**. Le bouton **Nettoyer la mémoire** comme le nettoyage automatique suivent ces choix. Si rien n'est coché, il n'y a rien à faire : le bouton **Nettoyer la mémoire** est grisé.
 
 **Pour un nettoyage plus poussé**
 Activer **Liste de veille \*** et **Liste des pages modifiées \*** libère aussi tout le cache et la mémoire en attente d'écriture : c'est ce qui libère le plus de mémoire. Cela peut toutefois provoquer de brèves saccades en jeu ou pendant une vidéo ; activez-les seulement au besoin et laissez-les désactivés le reste du temps.
@@ -150,7 +150,7 @@ Activer **Liste de veille \*** et **Liste des pages modifiées \*** libère auss
 **Cache** dans **Accueil** est la mémoire que Windows garde au cas où elle resservirait — la même valeur que « En cache » dans le Gestionnaire des tâches. Une valeur élevée n'est pas mauvaise en soi, mais si vos jeux saccadent, essayez d'activer le vidage du cache ci-dessus.
 
 **Démarrer automatiquement avec Windows**
-Activez **Config → Lancer au démarrage** : peu après l'ouverture de votre session Windows, MemoryCleaner démarre discrètement dans la barre d'état — sans demande d'autorisation d'administrateur. C'est activé d'emblée dans la version installée.
+Activez **Paramètres → Lancer au démarrage** : peu après l'ouverture de votre session Windows, MemoryCleaner démarre discrètement dans la barre d'état — sans demande d'autorisation d'administrateur. C'est activé d'emblée dans la version installée.
 
 **Le garder actif après avoir fermé la fenêtre**
 Le X de la fenêtre ne quitte pas MemoryCleaner : il passe dans la barre d'état et continue le nettoyage automatique. Il libère alors aussi toute la mémoire de la fenêtre, si bien que le laisser tourner ne coûte presque rien. Pour quitter complètement, faites un clic droit sur l'icône → **Quitter** et confirmez.
@@ -159,7 +159,7 @@ Le X de la fenêtre ne quitte pas MemoryCleaner : il passe dans la barre d'état
 Si vous quittez pendant un nettoyage, le bouton devient **Quitter après le nettoyage**, et le programme se ferme une fois le nettoyage terminé. Le nettoyage n'est jamais interrompu en cours de route.
 
 **Rétablir tous les réglages**
-Cliquez sur **Par défaut** en bas de **Config** et confirmez : tous les réglages de nettoyage automatique et de zones à nettoyer reviennent à leurs valeurs par défaut. **Lancer au démarrage** n'est pas modifié.
+Cliquez sur **Par défaut** en bas de **Paramètres** et confirmez : tous les réglages de nettoyage automatique et de zones à nettoyer reviennent à leurs valeurs par défaut. **Lancer au démarrage** n'est pas modifié.
 
 **Le relancer alors qu'il tourne déjà**
 Un seul MemoryCleaner fonctionne à la fois. Le relancer alors qu'il est dans la barre d'état n'en démarre pas un nouveau : la fenêtre de celui qui tourne déjà s'ouvre.
@@ -171,12 +171,12 @@ Chaque réglage est enregistré dès que vous le modifiez et réutilisé au proc
 | Élément | Par défaut |
 |---|---|
 | Nettoyage selon l'utilisation de la mémoire physique · du fichier de pagination · de l'ensemble de travail | Désactivé (seuil de 90 % une fois activé) |
-| Nettoyer quand l'intervalle (minutes) dépasse. | Désactivé (30 minutes une fois activé) |
+| Nettoyer quand l'intervalle (minutes) dépasse | Désactivé (30 minutes une fois activé) |
 | Vider le cache (liste de veille) | Désactivé (cache ≥ 1024 Mo · mémoire libre < 4096 Mo une fois activé) |
 | Ne pas nettoyer en plein écran | Activé |
 | Zones à nettoyer | Cache de fichiers · Travail · Liste de veille (basse priorité) · Cache du registre · Combiner la mémoire |
 | Lancer au démarrage | Activé dans la version installée |
-| Cliquez sur l'icône de la barre pour nettoyer. | Désactivé |
+| Nettoyer au clic sur l'icône de la barre | Désactivé |
 | Langue | Suit le paramètre de région de Windows (anglais si la langue n'est pas prise en charge) |
 
 ## Configuration requise
@@ -184,7 +184,6 @@ Chaque réglage est enregistré dès que vous le modifiez et réutilisé au proc
 - Windows 10 · Windows 11 (64 bits)
 - Droits d'administrateur — nécessaires pour nettoyer la mémoire. Une demande d'autorisation s'affiche au lancement (mais pas au démarrage via **Lancer au démarrage**).
 - Aucun autre composant à installer.
-- La connexion Internet ne sert qu'aux avis de nouvelle version.
 
 ## Mises à jour
 
